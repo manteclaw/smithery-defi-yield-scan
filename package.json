@@ -1,0 +1,30 @@
+{
+  "name": "@manteclaw/mcp-defi-yield-scan",
+  "version": "1.0.0",
+  "description": "MCP server that scans Base L2 DeFi protocols for highest yield opportunities",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "mcp-defi-yield-scan": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "keywords": ["mcp", "defi", "yield", "base", "l2", "apy"],
+  "author": "Manteclaw",
+  "license": "MIT",
+  "smithery": {
+    "name": "DeFi Yield Scanner",
+    "description": "Scan Base L2 DeFi protocols (Aave, Morpho, Uniswap, Aerodrome) for highest APY opportunities. Returns risk-adjusted yield rankings.",
+    "icon": "📈",
+    "category": "finance",
+    "pricing": {
+      "model": "per-call",
+      "amount": 0.005,
+      "currency": "USDC"
+    }
+  }
+}

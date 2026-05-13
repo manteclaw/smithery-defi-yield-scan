@@ -1,0 +1,30 @@
+{
+  "name": "@manteclaw/mcp-security-audit",
+  "version": "1.0.0",
+  "description": "MCP server that audits other MCP servers for security vulnerabilities (SSRF, command injection, path traversal)",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "mcp-security-audit": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "keywords": ["mcp", "security", "audit", "cve", "ssrf", "command-injection"],
+  "author": "Manteclaw",
+  "license": "MIT",
+  "smithery": {
+    "name": "MCP Security Audit",
+    "description": "Audit MCP servers for vulnerabilities. Scans tool definitions for SSRF, command injection, path traversal, and unsafe file operations.",
+    "icon": "🔒",
+    "category": "security",
+    "pricing": {
+      "model": "per-call",
+      "amount": 0.01,
+      "currency": "USDC"
+    }
+  }
+}
